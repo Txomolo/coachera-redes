@@ -1,0 +1,29 @@
+[
+ {
+  "fecha": "2026-12-02",
+  "hora": "18:00",
+  "tipo": "carrusel",
+  "tema": "Tus mensajes: escríbelo una vez",
+  "archivos": [
+   "p1-1.jpg",
+   "p1-2.jpg",
+   "p1-3.jpg",
+   "p1-4.jpg",
+   "p1-5.jpg"
+  ],
+  "texto": "¿Cuántas veces has escrito «Hola, bienvenido, tu rutina ya está en la app…» este mes?\n\nEn Coachera lo escribes una vez, con tus palabras. Tu bienvenida le llega a cada cliente nuevo al asignarle su primera rutina, con su nombre puesto y, si quieres, con tu audio.\n\nTus respuestas de siempre (tarifas, horarios) están a un toque en el chat: se ponen en la casilla y las envías tú. Y el «¿cómo va la semana?» sale solo el día que elijas, si lo enciendes.\n\nTodo llega como un mensaje tuyo, sin nada que diga que es automático.\n\nGuárdalo y pásaselo a ese compañero que copia y pega el mismo mensaje cada lunes.\n\nGratis hasta 5 clientes, sin tarjeta. Enlace en la bio.\n\n#entrenadorpersonal #entrenadoronline #asesoriaonline"
+ },
+ {
+  "fecha": "2026-12-04",
+  "hora": "18:00",
+  "tipo": "carrusel",
+  "tema": "Pega tu dieta",
+  "archivos": [
+   "p2-1.jpg",
+   "p2-2.jpg",
+   "p2-3.jpg",
+   "p2-4.jpg"
+  ],
+  "texto": "¿Tu dieta vive en un PDF o en un chat de WhatsApp?\n\nEn Coachera la pegas tal cual: días ON y OFF, opciones en cada comida y sus cantidades. La app te enseña qué ha entendido de cada línea, y lo que no reconoce se queda escrito como lo pusiste.\n\nTu cliente ve en su móvil el menú que le toca hoy, de entreno o de descanso, con sus opciones. Si no tiene un alimento, toca «Cambiar» y la app le dice cuánto tomar de otro.\n\nGuárdalo para cuando pases tu próxima dieta.\n\nGratis hasta 5 clientes, sin tarjeta. Enlace en la bio.\n\n#entrenadorpersonal #entrenadoronline #asesoriaonline #nutriciondeportiva"
+ }
+]

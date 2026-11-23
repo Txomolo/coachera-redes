@@ -1,0 +1,70 @@
+[
+ {
+  "nombre": "panel-tus-mensajes",
+  "escena": "entrenador",
+  "alto": 812,
+  "datos": {
+   "vista": "v-config",
+   "config": "mensajes",
+   "mensajes": "guardados"
+  },
+  "escala": 3
+ },
+ {
+  "nombre": "panel-bienvenida",
+  "escena": "entrenador",
+  "alto": 812,
+  "datos": {
+   "vista": "v-biblioteca",
+   "abrir": "asignado",
+   "mensajes": "guardados",
+   "primeraRutina": true
+  },
+  "escala": 3
+ },
+ {
+  "nombre": "panel-tus-mensajes-chat",
+  "escena": "entrenador",
+  "alto": 812,
+  "datos": {
+   "vista": "v-mensajes",
+   "chat": "c1",
+   "abrir": "tus-mensajes",
+   "mensajes": "guardados"
+  },
+  "escala": 3
+ },
+ {
+  "nombre": "cliente-dieta-entreno",
+  "escena": "cliente",
+  "alto": 812,
+  "datos": {
+   "vista": "c-nutricion",
+   "dieta": "menus"
+  },
+  "escala": 3,
+  "antes": "const el=[...document.querySelectorAll('#c-nutricion h2,#c-nutricion h3,#c-nutricion .label,#c-nutricion div,#c-nutricion span')].find(e=>/Tu menú de hoy/.test(e.textContent)&&e.children.length<3); if(el){el.scrollIntoView({block:'start'}); const s=document.getElementById('phone-screen'); if(s) s.scrollTop-=70;} await new Promise(r=>setTimeout(r,300));"
+ },
+ {
+  "nombre": "cliente-dieta-descanso",
+  "escena": "cliente",
+  "alto": 812,
+  "datos": {
+   "vista": "c-nutricion",
+   "dieta": "menus",
+   "dia": "descanso"
+  },
+  "escala": 3,
+  "antes": "const el=[...document.querySelectorAll('#c-nutricion h2,#c-nutricion h3,#c-nutricion .label,#c-nutricion div,#c-nutricion span')].find(e=>/Tu menú de hoy/.test(e.textContent)&&e.children.length<3); if(el){el.scrollIntoView({block:'start'}); const s=document.getElementById('phone-screen'); if(s) s.scrollTop-=70;} await new Promise(r=>setTimeout(r,300));"
+ },
+ {
+  "nombre": "panel-pegar-dieta",
+  "escena": "entrenador",
+  "alto": 812,
+  "datos": {
+   "vista": "v-biblioteca",
+   "abrir": "dieta"
+  },
+  "escala": 3
+ }
+]
