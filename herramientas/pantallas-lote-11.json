@@ -1,0 +1,17 @@
+[
+ {
+  "nombre": "cliente-dia-libre",
+  "escena": "cliente",
+  "alto": 812,
+  "datos": { "hoy": "2026-10-10", "diasLibres": 1 },
+  "escala": 3,
+  "antes": "const el=document.querySelector('.hoja-libres'); if(el){const c=el.closest('.card')||el; c.scrollIntoView({block:'start'}); const s=document.getElementById('phone-screen'); if(s) s.scrollTop-=330;} await new Promise(r=>setTimeout(r,300));"
+ },
+ {
+  "nombre": "panel-dias-libres",
+  "escena": "entrenador",
+  "alto": 812,
+  "datos": { "vista": "v-ficha", "abrir": "habitos", "libres": 1 },
+  "escala": 3
+ }
+]
