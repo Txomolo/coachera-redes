@@ -15,6 +15,9 @@ cópialo como `lote-NN.py` y cambia solo el diccionario `S` (una entrada por ima
    cp node_modules/@ibm/plex-mono/fonts/complete/woff/IBMPlexMono-{Regular,Medium,SemiBold}.woff ~/.local/share/fonts/
    fc-cache -f
    ```
+   **Comprueba que salen**: el Chromium nuevo no usa las .woff del sistema y pinta Arial sin avisar
+   (les pasó a los lotes 5 y 11, rehechos el 21-dic-2026). Conviértelas a .ttf con fonttools
+   (`TTFont(f)`, `flavor = None`, `save`), borra las .woff y repite `fc-cache -f`.
 2. **Pillow** (`pip install pillow`) y **Chromium** (variable `CHROME` con su ruta si no está en la de serie).
 
 ## Generar y publicar un lote
